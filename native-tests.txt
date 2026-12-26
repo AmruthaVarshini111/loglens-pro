@@ -1,0 +1,6 @@
+payments SSE + trace verified
+inventory SSE + trace verified
+auth-service SSE + trace verified
+API ingestion and duplicate rejection verified
+Rendered payment finding and 2 linked trace rows
+Passed 1 positive and 6 negative controls

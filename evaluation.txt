@@ -1,0 +1,9 @@
+Seed 731, 200 batches, injection probability 0.68
+{'TP': 300, 'TN': 500, 'FP': 0, 'FN': 0, 'raw FP': 5, 'wrong diagnoses': 0, 'correct diagnoses': 150, 'abstained on fault': 0}
+Precision 1.0 Recall 1.0
+Seed 20261226, 1000 batches, injection probability 0.68
+{'TP': 1500, 'TN': 2500, 'FP': 0, 'FN': 0, 'raw FP': 31, 'wrong diagnoses': 0, 'correct diagnoses': 750, 'abstained on fault': 0}
+Precision 1.0 Recall 1.0
+Seed 123456, 400 batches, injection probability 0.18
+{'TP': 298, 'TN': 1000, 'FP': 0, 'FN': 302, 'raw FP': 11, 'wrong diagnoses': 0, 'correct diagnoses': 46, 'abstained on fault': 254}
+Precision 1.0 Recall 0.49666666666666665

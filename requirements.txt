@@ -1,0 +1,5 @@
+fastapi==0.141.1
+uvicorn==0.52.1
+psycopg[binary]==3.3.11
+scikit-learn==1.8.0
+numpy>=1.26,<3

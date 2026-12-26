@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: loglens-av-demo
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: loglens-demo-db
+          property: connectionString
+      - key: PUBLIC_DEMO
+        value: "1"
+databases:
+  - name: loglens-demo-db
+    region: singapore
+    plan: free
+    postgresMajorVersion: "16"
+    ipAllowList: []
